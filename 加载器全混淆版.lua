@@ -1,145 +1,321 @@
-local _A=0 local _B=1 local _C for _=1,30 do _C=_A+_B _A=_B _B=_C end local _D=function(_x)return _x*_A-_B end local _E={_A,_B,_C} for _i=1,#_E do _E[_i]=_D(_E[_i]) end local _F=function() local _g=0 for _=1,100 do _g=_g+1 end return _g end local _H=_F()local _b64c="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/" local function _b64(_in) local _o="" local _a=0 local _b=0 for _i=1,#_in do local _v=_b64c:find(_in:sub(_i,_i),1,true) if _v then _v=_v-1 _a=_a*64+_v _b=_b+6 if _b>=8 then _b=_b-8 _o=_o..string.char(math.floor(_a/2^_b)) _a=_a%2^_b end end end return _o end local _S=setmetatable({},{__index=function(_t,_k)local _v=_b64(_k)rawset(_t,_k,_v)return _v end})
-╔═══════════════════════════════════════════════╗ ║                                               ║ ║              多游戏脚本加载器                  ║
-║                                               ║
-╚═══════════════════════════════════════════════╝ ]] local _77s5xqoyga9zn4npk = game:GetService(_S["UGxheWVycw=="])
-local _i0kawkql0p37cq = _77s5xqoyga9zn4npk.LocalPlayer
-local _pnaithmu8yzjx = _S["MTA4NDkzMjEyNQ=="] local _gcrzy195de = _S["bG9hZGVyX2NvbmZpZy50eHQ="] local _z7k49h6qsn = { { placeId = 77843161404023,
-        name = _S["6aSQ5Y6F"],
-display = _S["57uP6JCl5LiA5a626aSQ5Y6FIMK3IOWKoOmAn+eJiA=="],
-        url = _S["aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tLzExNDUxNDM0NC93eXp6MTExMTExMTFuYjY2Ni8yZjQzY2Q0ZTM5YmVjNDlkZWQzMDFiNWFlMWIwZDIxMzliYjBmMzBkLyVFNyVCQiU4RiVFOCU5MCVBNSVFNCVCOCU4MCVFNSVBRSVCNiVFOSVBNCU5MCVFNSU4RSU4NS5sdWE="],
-arg = nil, }, { placeId = 137233438285284, name = _S["6bih5Zy6"], display = _S["6bih5Zy66ISa5pys"],
-        url = _S["aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tLzExNDUxNDM0NC93eXp6MTExMTExMTFuYjY2Ni8yZjQzY2Q0ZTM5YmVjNDlkZWQzMDFiNWFlMWIwZDIxMzliYjBmMzBkLyVFOSVCOCVBMSVFNSU5QyVCQSVFOCU4NCU5QSVFNiU5QyVBQy5sdWE="],
-arg = nil, }, { placeId = 107778070777162, name = _S["6bih6JuL"], display = _S["5YG36LWw5LiA5Liq6bih6JuL"],
-        url = _S["aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tLzExNDUxNDM0NC93eXp6MTExMTExMTFuYjY2Ni9yZWZzL2hlYWRzL21haW4vJUU1JTgxJUI3JUU4JTlCJThCLmx1YQ=="],
-arg = nil, }, } local _1ay7pmr3rlkpacto52 = { [_S["am1idmhuag=="]] = true, [_S["MjAxMjgxMjAxMjgx"]] = true, [_S["NzloZW5ydWFu"]] = true, }
-local function _jkku1cv3sker4n3()
-local _159o7nv1jx29ceyap = false
-    for _ in pairs(_1ay7pmr3rlkpacto52) do
-_159o7nv1jx29ceyap = true break
+local _a=0
+local _b2=1
+local _c
+for _=1,25 do
+_c=_a+_b2
+_a=_b2
+_b2=_c
+end
+local _f=function(_x)
+return _x*_a-_b2+_c
+end
+local _g=_f(10)
+local _b="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
+local function _d(s)
+local r=""
+local e=0
+local c=0
+for i=1,#s do
+local v=_b:find(s:sub(i,i),1,true)
+if v then
+v=v-1
+e=e*64+v
+c=c+6
+if c>=8 then
+c=c-8
+r=r..string.char(math.floor(e/2^c))
+e=e%2^c
+end
+end
+end
+return r
+end
+local _S=setmetatable({},{__index=function(t,k)
+local v=_d(k)
+rawset(t,k,v)
+return v
+end})
+local _h=function()
+local _t={}
+for _i=1,50 do
+_t[_i]=_i*2
+end
+return #_t
+end
+local _j=_h()
+
+local _ixlnuqzau14cdc8 = game:GetService(_S["UGxheWVycw=="])
+local _nlylpu4ytez0zyu = _ixlnuqzau14cdc8.LocalPlayer
+
+local _3s1k874b89f9 = _S["MTA4NDkzMjEyNQ=="]
+local _e0fak6xme1aj = _S["bG9hZGVyX2NvbmZpZy50eHQ="]
+
+local _de6119u5fexhbe = (function()
+    local _qi11svdri6pg0k = _S[_S["VzNzaWNHeGhZMlZKWkNJNklEYzNPRFF6TVRZeE5EQTBNREl6TENBaWJtRnRaU0k2SUNMcHBKRGxqb1VpTENBaVpHbHpjR3hoZVNJNklDTG51NC9va0tYa3VJRGxycmJwcEpEbGpvVWd3cmNnNVlxZzZZQ2Y1NG1JSWl3Z0luVnliQ0k2SUNKb2RIUndjem92TDNKaGR5NW5hWFJvZFdKMWMyVnlZMjl1ZEdWdWRDNWpiMjB2TVRFME5URTBNelEwTDNkNWVub3hNVEV4TVRFeE1XNWlOalkyTHpKbU5ETmpaRFJsTXpsaVpXTTBPV1JsWkRNd01XSTFZV1V4WWpCa01qRXpPV0ppTUdZek1HUXZKVVUzSlVKQ0pUaEdKVVU0SlRrd0pVRTFKVVUwSlVJNEpUZ3dKVVUxSlVGRkpVSTJKVVU1SlVFMEpUa3dKVVUxSlRoRkpUZzFMbXgxWVNJc0lDSmhjbWNpT2lCdWRXeHNmU3dnZXlKd2JHRmpaVWxrSWpvZ01UTTNNak16TkRNNE1qZzFNamcwTENBaWJtRnRaU0k2SUNMcHVLSGxuTG9pTENBaVpHbHpjR3hoZVNJNklDTHB1S0hsbkxyb2hKcm1uS3dpTENBaWRYSnNJam9nSW1oMGRIQnpPaTh2Y21GM0xtZHBkR2gxWW5WelpYSmpiMjUwWlc1MExtTnZiUzh4TVRRMU1UUXpORFF2ZDNsNmVqRXhNVEV4TVRFeGJtSTJOall2TW1ZME0yTmtOR1V6T1dKbFl6UTVaR1ZrTXpBeFlqVmhaVEZpTUdReU1UTTVZbUl3WmpNd1pDOGxSVGtsUWpnbFFURWxSVFVsT1VNbFFrRWxSVGdsT0RRbE9VRWxSVFlsT1VNbFFVTXViSFZoSWl3Z0ltRnlaeUk2SUc1MWJHeDlMQ0I3SW5Cc1lXTmxTV1FpT2lBeE1EYzNOemd3TnpBM056Y3hOaklzSUNKdVlXMWxJam9nSXVtNG9laWJpeUlzSUNKa2FYTndiR0Y1SWpvZ0l1V0J0K2kxc09TNGdPUzRxdW00b2VpYml5SXNJQ0oxY213aU9pQWlhSFIwY0hNNkx5OXlZWGN1WjJsMGFIVmlkWE5sY21OdmJuUmxiblF1WTI5dEx6RXhORFV4TkRNME5DOTNlWHA2TVRFeE1URXhNVEZ1WWpZMk5pOXlaV1p6TDJobFlXUnpMMjFoYVc0dkpVVTFKVGd4SlVJM0pVVTRKVGxDSlRoQ0xteDFZU0lzSUNKaGNtY2lPaUJ1ZFd4c2ZWMD0="]]
+    local _u3nq3do034tj0zrl = game:GetService(_S["SHR0cFNlcnZpY2U="]):JSONDecode(_qi11svdri6pg0k)
+    return _u3nq3do034tj0zrl
+end)()
+
+local _6pkkumlwh0k15i = (function()
+    local _qi11svdri6pg0k = _S[_S["V3lKcWJXSjJhRzVxSWl3Z0lqSXdNVEk0TVRJd01USTRNU0lzSUNJM09XaGxibkoxWVc0aVhRPT0="]]
+    local _op9yvgrlbff = game:GetService(_S["SHR0cFNlcnZpY2U="]):JSONDecode(_qi11svdri6pg0k)
+    local _t = {}
+    for _i = 1, #_op9yvgrlbff do
+        _t[_op9yvgrlbff[_i]] = true
     end
-    if not _159o7nv1jx29ceyap then
-return true
+    return _t
+end)()
+
+local function _hjalua8zwj9rzi()
+
+    local _y3xsypmrodb = false
+    for _ in pairs(_6pkkumlwh0k15i) do
+        _y3xsypmrodb = true
+        break
     end
-    if _1ay7pmr3rlkpacto52[_i0kawkql0p37cq.Name] then
-return true else pcall(function() setclipboard(_pnaithmu8yzjx) end) pcall(function()
+    if not _y3xsypmrodb then
+        return true  
+    end
+
+    if _6pkkumlwh0k15i[_nlylpu4ytez0zyu.Name] then
+        return true
+    else
+
+        pcall(function() setclipboard(_3s1k874b89f9) end)
+        pcall(function()
             if syn and syn.write_clipboard then
-syn.write_clipboard(_pnaithmu8yzjx)
+                syn.write_clipboard(_3s1k874b89f9)
             end
-end) wait(0.3) _i0kawkql0p37cq:Kick(_S["5L2g5rKh5pyJ6KKr5Yqg5YWl55m95ZCN5Y2VXG7nvqTlj7flt7LlpI3liLY6IA=="] .. _pnaithmu8yzjx) return false
+        end)
+        wait(0.3)
+        _nlylpu4ytez0zyu:Kick(_S["5L2g5rKh5pyJ6KKr5Yqg5YWl55m95ZCN5Y2VXG7nvqTlj7flt7LlpI3liLY6IA=="] .. _3s1k874b89f9)
+        return false
     end
 end
-local function _i5kxw37fj8fz0h842() local _asv0ologm5 = game.Name local _rlmcupw3hdvoii = game.PlaceId
-    for i = 1, #_z7k49h6qsn do
-local _qfmwuqv6es8axxwavz = _z7k49h6qsn[i]
-        if _qfmwuqv6es8axxwavz.placeId and _qfmwuqv6es8axxwavz.placeId == _rlmcupw3hdvoii then
-return _qfmwuqv6es8axxwavz
+
+local function _xqaus8rcnqn()
+    local _3q7ien13pg1 = game.Name
+    local _jsx0baiwvuaig = game.PlaceId
+
+    for i = 1, #_de6119u5fexhbe do
+        local _o3zzaqeo28hnd4f = _de6119u5fexhbe[i]
+        if _o3zzaqeo28hnd4f.placeId and _o3zzaqeo28hnd4f.placeId == _jsx0baiwvuaig then
+            return _o3zzaqeo28hnd4f
         end
     end
-local _ale8zi6mmwa5hrg4g = _asv0ologm5:lower()
-    for i = 1, #_z7k49h6qsn do
-local _qfmwuqv6es8axxwavz = _z7k49h6qsn[i]
-        if _qfmwuqv6es8axxwavz.name and _ale8zi6mmwa5hrg4g:find(_qfmwuqv6es8axxwavz.name:lower(), 1, true) then
-return _qfmwuqv6es8axxwavz
+
+    local _qkbnxrk5m0xw = _3q7ien13pg1:lower()
+    for i = 1, #_de6119u5fexhbe do
+        local _o3zzaqeo28hnd4f = _de6119u5fexhbe[i]
+        if _o3zzaqeo28hnd4f.name and _qkbnxrk5m0xw:find(_o3zzaqeo28hnd4f.name:lower(), 1, true) then
+            return _o3zzaqeo28hnd4f
         end
     end
-return nil
+
+    return nil
 end
-local function _rl1hm0fjbwx4yzy() local _uyhwfh9lv5rqql74k = _i5kxw37fj8fz0h842()
-    if _uyhwfh9lv5rqql74k then
-pcall(function() game:GetService(_S["U3RhcnRlckd1aQ=="]):SetCore(_S["U2VuZE5vdGlmaWNhdGlvbg=="], { Title = _S["5Yqg6L295oiQ5Yqf"],
-                Text = _S["5q2j5Zyo5Yqg6L29OiA="] .. _uyhwfh9lv5rqql74k.display,
-Duration = 3, }) end) local _tgr5epeksx8, err = pcall(function() local _55xsx9mlkw77w2j = game:HttpGet(_uyhwfh9lv5rqql74k.url)
-            if _uyhwfh9lv5rqql74k.arg then
-loadstring(_55xsx9mlkw77w2j)(_uyhwfh9lv5rqql74k.arg) else loadstring(_55xsx9mlkw77w2j)()
+
+local function _n0e0eln9zq00q2nb()
+    local _m7dueg5y91o = _xqaus8rcnqn()
+
+    if _m7dueg5y91o then
+        pcall(function()
+            game:GetService(_S["U3RhcnRlckd1aQ=="]):SetCore(_S["U2VuZE5vdGlmaWNhdGlvbg=="], {
+                Title = _S["5Yqg6L295oiQ5Yqf"],
+                Text = _S["5q2j5Zyo5Yqg6L29OiA="] .. _m7dueg5y91o.display,
+                Duration = 3,
+            })
+        end)
+
+        local _qox7h51t2tm, err = pcall(function()
+            local _nokcyb26h4yna = game:HttpGet(_m7dueg5y91o.url)
+            if _m7dueg5y91o.arg then
+                loadstring(_nokcyb26h4yna)(_m7dueg5y91o.arg)
+            else
+                loadstring(_nokcyb26h4yna)()
             end
-end)
-        if not _tgr5epeksx8 then
-warn(_S["W+WKoOi9veWZqF0g5Yqg6L295aSx6LSlOg=="], err) pcall(function()
+        end)
+
+        if not _qox7h51t2tm then
+            warn(_S["W+WKoOi9veWZqF0g5Yqg6L295aSx6LSlOg=="], err)
+            pcall(function()
                 game:GetService(_S["U3RhcnRlckd1aQ=="]):SetCore(_S["U2VuZE5vdGlmaWNhdGlvbg=="], {
-Title = _S["5Yqg6L295aSx6LSl"], Text = tostring(err), Duration = 5, }) end)
+                    Title = _S["5Yqg6L295aSx6LSl"],
+                    Text = tostring(err),
+                    Duration = 5,
+                })
+            end)
         end
-else pcall(function() game:GetService(_S["U3RhcnRlckd1aQ=="]):SetCore(_S["U2VuZE5vdGlmaWNhdGlvbg=="], { Title = _S["5pqC5LiN5pSv5oyB"],
+    else
+        pcall(function()
+            game:GetService(_S["U3RhcnRlckd1aQ=="]):SetCore(_S["U2VuZE5vdGlmaWNhdGlvbg=="], {
+                Title = _S["5pqC5LiN5pSv5oyB"],
                 Text = _S["5b2T5YmN5ri45oiPOiA="] .. game.Name,
-Duration = 5, }) end)
+                Duration = 5,
+            })
+        end)
     end
 end
-local _7s46ndb4ayg = (writefile and readfile) local function _gfzawtq66i3g()
-    if not _7s46ndb4ayg then return false end
-    if isfile and isfile(_gcrzy195de) then
-return readfile(_gcrzy195de) == _S["dHJ1ZQ=="]
+
+local _nzubin1gtjd = (writefile and readfile)
+
+local function _zh0az0hfk8ckk()
+    if not _nzubin1gtjd then return false end
+    if isfile and isfile(_e0fak6xme1aj) then
+        return readfile(_e0fak6xme1aj) == _S["dHJ1ZQ=="]
     end
-return false
+    return false
 end
-local function _j6q8rmn5kxstz()
-    if _7s46ndb4ayg then
-writefile(_gcrzy195de, _S["dHJ1ZQ=="])
+
+local function _bkn7u9jfmxda47()
+    if _nzubin1gtjd then
+        writefile(_e0fak6xme1aj, _S["dHJ1ZQ=="])
     end
 end
-if _gfzawtq66i3g() then
-    if _jkku1cv3sker4n3() then
-_rl1hm0fjbwx4yzy()
+
+if _zh0az0hfk8ckk() then
+    if _hjalua8zwj9rzi() then
+        _n0e0eln9zq00q2nb()
     end
-return
+    return
 end
-local _v5ugiq4t7r = Instance.new(_S["U2NyZWVuR3Vp"]) _v5ugiq4t7r.Parent = game.CoreGui _v5ugiq4t7r.ResetOnSpawn = false
-local _rf3ujujbmnh = Instance.new(_S["RnJhbWU="])
-_rf3ujujbmnh.Size = UDim2.new(0, 340, 0, 220) _rf3ujujbmnh.AnchorPoint = Vector2.new(0.5, 0.5) _rf3ujujbmnh.Position = UDim2.new(0.5, 0, 0.5, 0)
-_rf3ujujbmnh.BackgroundColor3 = Color3.fromRGB(22, 22, 28)
-_rf3ujujbmnh.BackgroundTransparency = 0.1 _rf3ujujbmnh.Parent = _v5ugiq4t7r _rf3ujujbmnh.Active = true _rf3ujujbmnh.Draggable = true
-local _emxc3mv5nv = Instance.new(_S["VUlDb3JuZXI="])
-_emxc3mv5nv.CornerRadius = UDim.new(0, 14) _emxc3mv5nv.Parent = _rf3ujujbmnh local _2farbu80zcm = Instance.new(_S["VGV4dExhYmVs"])
-_2farbu80zcm.Size = UDim2.new(1, 0, 0, 40)
-_2farbu80zcm.Position = UDim2.new(0, 0, 0, 12) _2farbu80zcm.Text = _S["6ISa5pys5Yqg6L295Zmo"] _2farbu80zcm.TextColor3 = Color3.new(1, 1, 1)
-_2farbu80zcm.BackgroundTransparency = 1
-_2farbu80zcm.Font = Enum.Font.SourceSansBold _2farbu80zcm.TextSize = 22 _2farbu80zcm.Parent = _rf3ujujbmnh
-local _zb6rzek0gd4 = Instance.new(_S["VGV4dExhYmVs"])
-_zb6rzek0gd4.Size = UDim2.new(1, 0, 0, 25) _zb6rzek0gd4.Position = UDim2.new(0, 0, 0, 50) _zb6rzek0gd4.Text = _S["6LSt5Lmw6K+35YqgUVHnvqQ="]
-_zb6rzek0gd4.TextColor3 = Color3.fromRGB(170, 170, 170)
-_zb6rzek0gd4.BackgroundTransparency = 1 _zb6rzek0gd4.Font = Enum.Font.SourceSans _zb6rzek0gd4.TextSize = 14 _zb6rzek0gd4.Parent = _rf3ujujbmnh
-local _bmgs7yxgr7 = Instance.new(_S["VGV4dExhYmVs"])
-_bmgs7yxgr7.Size = UDim2.new(1, 0, 0, 35) _bmgs7yxgr7.Position = UDim2.new(0, 0, 0, 80) _bmgs7yxgr7.Text = _S["UVHnvqQ6IA=="] .. _pnaithmu8yzjx
-_bmgs7yxgr7.TextColor3 = Color3.fromRGB(100, 180, 255)
-_bmgs7yxgr7.BackgroundTransparency = 1 _bmgs7yxgr7.Font = Enum.Font.SourceSansBold _bmgs7yxgr7.TextSize = 20 _bmgs7yxgr7.Parent = _rf3ujujbmnh
-local _qlonway0ew8 = false
-local _89du216zjab8 = Instance.new(_S["VGV4dEJ1dHRvbg=="]) _89du216zjab8.Size = UDim2.new(0, 20, 0, 20)
-_89du216zjab8.Position = UDim2.new(0, 30, 0, 130)
-_89du216zjab8.BackgroundColor3 = Color3.fromRGB(45, 45, 55) _89du216zjab8.Text = _S[""] _89du216zjab8.TextColor3 = Color3.fromRGB(100, 255, 120)
-_89du216zjab8.TextSize = 16
-_89du216zjab8.Font = Enum.Font.SourceSansBold _89du216zjab8.Parent = _rf3ujujbmnh local _fpokeihmy7ysmv = Instance.new(_S["VUlDb3JuZXI="])
-_fpokeihmy7ysmv.CornerRadius = UDim.new(0, 4)
-_fpokeihmy7ysmv.Parent = _89du216zjab8 local _nk86ppj21vsk = Instance.new(_S["VGV4dExhYmVs"]) _nk86ppj21vsk.Size = UDim2.new(0, 150, 0, 22)
-_nk86ppj21vsk.Position = UDim2.new(0, 58, 0, 129)
-_nk86ppj21vsk.Text = _S["5LiN5YaN5o+Q56S6"] _nk86ppj21vsk.TextColor3 = Color3.new(1, 1, 1) _nk86ppj21vsk.BackgroundTransparency = 1
-_nk86ppj21vsk.TextXAlignment = Enum.TextXAlignment.Left
-_nk86ppj21vsk.Font = Enum.Font.SourceSans _nk86ppj21vsk.TextSize = 14 _nk86ppj21vsk.Parent = _rf3ujujbmnh
-_89du216zjab8.MouseButton1Click:Connect(function()
-_qlonway0ew8 = not _qlonway0ew8 _89du216zjab8.Text = _qlonway0ew8 and _S["4pyT"] or _S[""] end) local function _3d11nyv4qh917vqji(_t1i3j1fx2i13gyiccu)
-    _t1i3j1fx2i13gyiccu.BackgroundColor3 = Color3.fromRGB(35, 35, 45)
-_t1i3j1fx2i13gyiccu.TextColor3 = Color3.new(1, 1, 1) _t1i3j1fx2i13gyiccu.Font = Enum.Font.SourceSansBold _t1i3j1fx2i13gyiccu.TextSize = 14
-    _t1i3j1fx2i13gyiccu.AutoButtonColor = false
-local _kzmwfmfbmg4y = Instance.new(_S["VUlDb3JuZXI="]) _kzmwfmfbmg4y.CornerRadius = UDim.new(0, 8) _kzmwfmfbmg4y.Parent = _t1i3j1fx2i13gyiccu
-    _t1i3j1fx2i13gyiccu.MouseEnter:Connect(function()
-_t1i3j1fx2i13gyiccu.BackgroundColor3 = Color3.fromRGB(55, 55, 70) end) _t1i3j1fx2i13gyiccu.MouseLeave:Connect(function()
-        _t1i3j1fx2i13gyiccu.BackgroundColor3 = Color3.fromRGB(35, 35, 45)
+
+local _245rt8tj4e1r = Instance.new(_S["U2NyZWVuR3Vp"])
+_245rt8tj4e1r.Parent = game.CoreGui
+_245rt8tj4e1r.ResetOnSpawn = false
+
+local _uut7dzvjfiyd = Instance.new(_S["RnJhbWU="])
+_uut7dzvjfiyd.Size = UDim2.new(0, 340, 0, 220)
+_uut7dzvjfiyd.AnchorPoint = Vector2.new(0.5, 0.5)
+_uut7dzvjfiyd.Position = UDim2.new(0.5, 0, 0.5, 0)
+_uut7dzvjfiyd.BackgroundColor3 = Color3.fromRGB(22, 22, 28)
+_uut7dzvjfiyd.BackgroundTransparency = 0.1
+_uut7dzvjfiyd.Parent = _245rt8tj4e1r
+_uut7dzvjfiyd.Active = true
+_uut7dzvjfiyd.Draggable = true
+
+local _nx305ortusrfmtc6 = Instance.new(_S["VUlDb3JuZXI="])
+_nx305ortusrfmtc6.CornerRadius = UDim.new(0, 14)
+_nx305ortusrfmtc6.Parent = _uut7dzvjfiyd
+
+local _kiwje6o6dyhlw63 = Instance.new(_S["VGV4dExhYmVs"])
+_kiwje6o6dyhlw63.Size = UDim2.new(1, 0, 0, 40)
+_kiwje6o6dyhlw63.Position = UDim2.new(0, 0, 0, 12)
+_kiwje6o6dyhlw63.Text = _S["6ISa5pys5Yqg6L295Zmo"]
+_kiwje6o6dyhlw63.TextColor3 = Color3.new(1, 1, 1)
+_kiwje6o6dyhlw63.BackgroundTransparency = 1
+_kiwje6o6dyhlw63.Font = Enum.Font.SourceSansBold
+_kiwje6o6dyhlw63.TextSize = 22
+_kiwje6o6dyhlw63.Parent = _uut7dzvjfiyd
+
+local _7tihfrj6tfotor = Instance.new(_S["VGV4dExhYmVs"])
+_7tihfrj6tfotor.Size = UDim2.new(1, 0, 0, 25)
+_7tihfrj6tfotor.Position = UDim2.new(0, 0, 0, 50)
+_7tihfrj6tfotor.Text = _S["6LSt5Lmw6K+35YqgUVHnvqQ="]
+_7tihfrj6tfotor.TextColor3 = Color3.fromRGB(170, 170, 170)
+_7tihfrj6tfotor.BackgroundTransparency = 1
+_7tihfrj6tfotor.Font = Enum.Font.SourceSans
+_7tihfrj6tfotor.TextSize = 14
+_7tihfrj6tfotor.Parent = _uut7dzvjfiyd
+
+local _id237klv2jpy = Instance.new(_S["VGV4dExhYmVs"])
+_id237klv2jpy.Size = UDim2.new(1, 0, 0, 35)
+_id237klv2jpy.Position = UDim2.new(0, 0, 0, 80)
+_id237klv2jpy.Text = _S["UVHnvqQ6IA=="] .. _3s1k874b89f9
+_id237klv2jpy.TextColor3 = Color3.fromRGB(100, 180, 255)
+_id237klv2jpy.BackgroundTransparency = 1
+_id237klv2jpy.Font = Enum.Font.SourceSansBold
+_id237klv2jpy.TextSize = 20
+_id237klv2jpy.Parent = _uut7dzvjfiyd
+
+local _pjxylkkscllxid = false
+
+local _43kfad55jt = Instance.new(_S["VGV4dEJ1dHRvbg=="])
+_43kfad55jt.Size = UDim2.new(0, 20, 0, 20)
+_43kfad55jt.Position = UDim2.new(0, 30, 0, 130)
+_43kfad55jt.BackgroundColor3 = Color3.fromRGB(45, 45, 55)
+_43kfad55jt.Text = _S[""]
+_43kfad55jt.TextColor3 = Color3.fromRGB(100, 255, 120)
+_43kfad55jt.TextSize = 16
+_43kfad55jt.Font = Enum.Font.SourceSansBold
+_43kfad55jt.Parent = _uut7dzvjfiyd
+
+local _890c02uzo1i97 = Instance.new(_S["VUlDb3JuZXI="])
+_890c02uzo1i97.CornerRadius = UDim.new(0, 4)
+_890c02uzo1i97.Parent = _43kfad55jt
+
+local _647hm9hz3scl81u = Instance.new(_S["VGV4dExhYmVs"])
+_647hm9hz3scl81u.Size = UDim2.new(0, 150, 0, 22)
+_647hm9hz3scl81u.Position = UDim2.new(0, 58, 0, 129)
+_647hm9hz3scl81u.Text = _S["5LiN5YaN5o+Q56S6"]
+_647hm9hz3scl81u.TextColor3 = Color3.new(1, 1, 1)
+_647hm9hz3scl81u.BackgroundTransparency = 1
+_647hm9hz3scl81u.TextXAlignment = Enum.TextXAlignment.Left
+_647hm9hz3scl81u.Font = Enum.Font.SourceSans
+_647hm9hz3scl81u.TextSize = 14
+_647hm9hz3scl81u.Parent = _uut7dzvjfiyd
+
+_43kfad55jt.MouseButton1Click:Connect(function()
+    _pjxylkkscllxid = not _pjxylkkscllxid
+    _43kfad55jt.Text = _pjxylkkscllxid and _S["4pyT"] or _S[""]
 end)
+
+local function _xlv3m4ykyafz48ng(_l00kmm9rhav3)
+    _l00kmm9rhav3.BackgroundColor3 = Color3.fromRGB(35, 35, 45)
+    _l00kmm9rhav3.TextColor3 = Color3.new(1, 1, 1)
+    _l00kmm9rhav3.Font = Enum.Font.SourceSansBold
+    _l00kmm9rhav3.TextSize = 14
+    _l00kmm9rhav3.AutoButtonColor = false
+    local bc = Instance.new(_S["VUlDb3JuZXI="])
+    bc.CornerRadius = UDim.new(0, 8)
+    bc.Parent = _l00kmm9rhav3
+
+    _l00kmm9rhav3.MouseEnter:Connect(function()
+        _l00kmm9rhav3.BackgroundColor3 = Color3.fromRGB(55, 55, 70)
+    end)
+    _l00kmm9rhav3.MouseLeave:Connect(function()
+        _l00kmm9rhav3.BackgroundColor3 = Color3.fromRGB(35, 35, 45)
+    end)
 end
-local _wlr3o0iicr7d7 = Instance.new(_S["VGV4dEJ1dHRvbg=="]) _wlr3o0iicr7d7.Size = UDim2.new(0.38, 0, 0, 42)
-_wlr3o0iicr7d7.Position = UDim2.new(0.08, 0, 1, -58)
-_wlr3o0iicr7d7.Text = _S["55u05o6l5L2/55So"] _wlr3o0iicr7d7.Parent = _rf3ujujbmnh _3d11nyv4qh917vqji(_wlr3o0iicr7d7)
-_wlr3o0iicr7d7.MouseButton1Click:Connect(function()
-    if not _jkku1cv3sker4n3() then return end
-    if _qlonway0ew8 then _j6q8rmn5kxstz() end
-_v5ugiq4t7r:Destroy() _rl1hm0fjbwx4yzy() end) local _613g44vorey = Instance.new(_S["VGV4dEJ1dHRvbg=="]) _613g44vorey.Size = UDim2.new(0.46, 0, 0, 42)
-_613g44vorey.Position = UDim2.new(0.5, 0, 1, -58)
-_613g44vorey.Text = _S["6LSt5Lmw6K+35YqgUVHnvqQ="] _613g44vorey.Parent = _rf3ujujbmnh _3d11nyv4qh917vqji(_613g44vorey)
-_613g44vorey.MouseButton1Click:Connect(function()
-    if not _jkku1cv3sker4n3() then return end
-pcall(function() setclipboard(_pnaithmu8yzjx) end) pcall(function()
+
+local _m5t0c0tk5c = Instance.new(_S["VGV4dEJ1dHRvbg=="])
+_m5t0c0tk5c.Size = UDim2.new(0.38, 0, 0, 42)
+_m5t0c0tk5c.Position = UDim2.new(0.08, 0, 1, -58)
+_m5t0c0tk5c.Text = _S["55u05o6l5L2/55So"]
+_m5t0c0tk5c.Parent = _uut7dzvjfiyd
+_xlv3m4ykyafz48ng(_m5t0c0tk5c)
+
+_m5t0c0tk5c.MouseButton1Click:Connect(function()
+    if not _hjalua8zwj9rzi() then return end
+    if _pjxylkkscllxid then _bkn7u9jfmxda47() end
+    _245rt8tj4e1r:Destroy()
+    _n0e0eln9zq00q2nb()
+end)
+
+local _j0y4z39mst5hk = Instance.new(_S["VGV4dEJ1dHRvbg=="])
+_j0y4z39mst5hk.Size = UDim2.new(0.46, 0, 0, 42)
+_j0y4z39mst5hk.Position = UDim2.new(0.5, 0, 1, -58)
+_j0y4z39mst5hk.Text = _S["6LSt5Lmw6K+35YqgUVHnvqQ="]
+_j0y4z39mst5hk.Parent = _uut7dzvjfiyd
+_xlv3m4ykyafz48ng(_j0y4z39mst5hk)
+
+_j0y4z39mst5hk.MouseButton1Click:Connect(function()
+    if not _hjalua8zwj9rzi() then return end
+
+    pcall(function() setclipboard(_3s1k874b89f9) end)
+    pcall(function()
         if syn and syn.write_clipboard then
-syn.write_clipboard(_pnaithmu8yzjx)
+            syn.write_clipboard(_3s1k874b89f9)
         end
-end)
-    if _qlonway0ew8 then _j6q8rmn5kxstz() end
-_613g44vorey.Text = _S["576k5Y+35bey5aSN5Yi2IOKckw=="] _613g44vorey.BackgroundColor3 = Color3.fromRGB(60, 150, 80) wait(0.6) _v5ugiq4t7r:Destroy()
-    _rl1hm0fjbwx4yzy()
+    end)
+
+    if _pjxylkkscllxid then _bkn7u9jfmxda47() end
+
+    _j0y4z39mst5hk.Text = _S["576k5Y+35bey5aSN5Yi2IOKckw=="]
+    _j0y4z39mst5hk.BackgroundColor3 = Color3.fromRGB(60, 150, 80)
+
+    wait(0.6)
+
+    _245rt8tj4e1r:Destroy()
+    _n0e0eln9zq00q2nb()
 end)
